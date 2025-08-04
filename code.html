@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MultiVendas - Sua Loja Omnichannel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Efeitos de hover e transições */
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        
+        /* Animações */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .animate-fadein {
+            animation: fadeIn 0.6s ease-out forwards;
+        }
+        
+        /* Grade responsiva */
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Barra de navegação -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-store-alt text-2xl text-blue-600"></i>
+                    <span class="text-xl font-bold text-gray-800">MultiVendas</span>
+                </div>
+                
+                <!-- Menu principal -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#" class="text-blue-600 font-medium">Início</a>
+                    <div class="relative group">
+                        <button class="flex items-center font-medium text-gray-600 hover:text-blue-600">
+                            Categorias <i class="fas fa-chevron-down ml-2 text-sm"></i>
+                        </button>
+                        <div class="absolute hidden group-hover:block bg-white shadow-xl rounded-md mt-2 py-2 w-48">
+                            <a href="#" class="block px-4 py-2 hover:bg-blue-50 text-gray-700">Produtos Físicos</a>
+                            <a href="#" class="block px-4 py-2 hover:bg-blue-50 text-gray-700">Digitais</a>
+                            <a href="#" class="block px-4 py-2 hover:bg-blue-50 text-gray-700">Serviços</a>
+                            <a href="#" class="block px-4 py-2 hover:bg-blue-50 text-gray-700">Cursos</a>
+                        </div>
+                    </div>
+                    <a href="#" class="font-medium text-gray-600 hover:text-blue-600">Para Vendedores</a>
+                    <a href="#" class="font-medium text-gray-600 hover:text-blue-600">Contato</a>
+                </div>
+                
+                <!-- Ícones de ação -->
+                <div class="flex items-center space-x-4">
+                    <button class="p-2 rounded-full hover:bg-gray-100">
+                        <i class="fas fa-search text-gray-600"></i>
+                    </button>
+                    <button class="p-2 rounded-full hover:bg-gray-100 relative">
+                        <i class="fas fa-shopping-cart text-gray-600"></i>
+                        <span class="absolute -top-1 -right-1 bg-red-500 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">3</span>
+                    </button>
+                    <button class="md:hidden p-2 rounded-full hover:bg-gray-100">
+                        <i class="fas fa-bars text-gray-600"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6 animate-fadein">A Plataforma Completa para Seus Negócios</h1>
+            <p class="text-xl mb-8 max-w-2xl mx-auto animate-fadein" style="animation-delay: 0.2s;">Venda qualquer tipo de produto ou serviço com ferramentas profissionais integradas</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4 animate-fadein" style="animation-delay: 0.4s;">
+                <button class="bg-white text-blue-600 px-8 py-3 rounded-lg font-bold hover:bg-gray-100 transition duration-300 shadow-lg">
+                    Comece a Vender
+                </button>
+                <button class="bg-transparent border-2 border-white px-8 py-3 rounded-lg font-bold hover:bg-white hover:text-blue-600 transition duration-300">
+                    Ver Demonstração
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção de Recursos -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Tudo o Que Você Precisa para Vender Online</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">De produtos físicos a serviços digitais, nossa plataforma oferece soluções completas para diversos modelos de negócio</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Recurso 1 -->
+                <div class="bg-gray-50 p-6 rounded-xl card-hover transition duration-300">
+                    <div class="bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-box-open text-blue-600 text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Produtos Físicos</h3>
+                    <p class="text-gray-600">Venda roupas, eletrônicos, artigos para casa e qualquer produto físico com gestão de estoque</p>
+                </div>
+                
+                
